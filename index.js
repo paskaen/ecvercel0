@@ -20,9 +20,9 @@ const { WebSocket, createWebSocketStream } = require('ws');
 const UUID = process.env.UUID || 'd1cf4b9c-3e57-085d-b34a-797fcf601381';
 const NEZHA_SERVER = process.env.NEZHA_SERVER || '';
 const NEZHA_KEY = process.env.NEZHA_KEY || '';             
-const DOMAIN = process.env.DOMAIN || 'your-domain.com';    
+const DOMAIN = process.env.DOMAIN || 'fdecvercel.paskaen.cloudns.pro';    
 const AUTO_ACCESS = process.env.AUTO_ACCESS || false;      
-const SUB_PATH = process.env.SUB_PATH || 'vercel';           
+const SUB_PATH = process.env.SUB_PATH || 'sub';           
 const NAME = process.env.NAME || 'Vercel';                       
 const PORT = process.env.PORT || 3000;                    
 
